@@ -1,0 +1,4 @@
+# 컴퓨터가 저절로 만드는 파일은 GitHub에 올리지 않습니다.
+.DS_Store
+Thumbs.db
+desktop.ini

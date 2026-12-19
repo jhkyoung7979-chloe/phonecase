@@ -751,7 +751,7 @@ window.ESCAPE_CONFIG = {
   ],
 
   // 잠금화면 배경 사진 파일
-  "wallpaper": "images/lockscreen.avif",
+  "wallpaper": "images/lockscreen-sky.jpg",
 
   "delay": 5,
 
